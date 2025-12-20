@@ -5,7 +5,7 @@ The application allows users to upload images or capture them via a webcam and r
 
 ---
 
-## 🚀 Features
+## Features
 
 - Upload images for object detection
 - Real-time object detection using webcam
@@ -14,7 +14,7 @@ The application allows users to upload images or capture them via a webcam and r
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Frontend
 
@@ -51,25 +51,26 @@ Object-Detection-App
 
 ### 1.Clone the repository
 
--git clone Scene-Analysis-suite[https://github.com/ganavlikhita19/Scene-Analysis-suit.git]
--cd object_count
+- git clone Scene-Analysis-suite[https://github.com/ganavlikhita19/Scene-Analysis-suit.git]
+- cd object_count
 
 ### 2.Backend Setup
 
 - cd object_count_backend
 - pip install -r requirements.txt
-  -python -m uvicorn main:app --reload
+- python -m uvicorn main:app --reload
 
 ### 3.Frontend Setup
 
--cd object-count-frontend
--npm install
--npm run dev
+- cd object-count-frontend
+- npm install
+- npm run dev
 
 ### 4.How It Works
 
-#### 🔄 Application Flow Diagram
+#### Application Flow Diagram
 
+```mermaid
 flowchart TD
 A[User Uploads Image / Captures via Webcam] --> B[Frontend (React UI)]
 B --> C[Send Image to Backend API]
@@ -78,10 +79,11 @@ D --> E[Deep Learning Model]
 E --> F[Detected Objects with Bounding Boxes]
 F --> G[Send JSON Response]
 G --> H[Display Results on UI]
+```
 
 ### 5. Sample Ouptut
 
--Describe the object and its count
+- Describe the object and its count
 
 ---
 
@@ -93,9 +95,5 @@ G --> H[Display Results on UI]
 
 ### API Response
 
--Request: Image file
--Response: JSON containing detected objects and coordinates
-
-```
-
-```
+- Request: Image file
+- Response: JSON containing detected objects and coordinates
