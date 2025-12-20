@@ -11,7 +11,6 @@ The application allows users to upload images or capture them via a webcam and r
 - Real-time object detection using webcam
 - Displays detected objects with labels
 - History section to view previously analyzed images
-- Responsive and clean UI
 
 ---
 
@@ -28,8 +27,75 @@ The application allows users to upload images or capture them via a webcam and r
 - Python
 - Flask
 - OpenCV
-- Deep Learning Model (YOLO / SSD / Faster R-CNN – configurable)
+- Deep Learning Model (YOLO)
 
 ---
 
-## 📂 Project Structure
+## Project Structure
+
+Object-Detection-App
+├── backend
+│ ├── app.py
+│ ├── model
+│ │ └── .gitkeep
+│ └── requirements.txt
+├── frontend
+│ ├── public
+│ │ └── index.html
+│ ├── src
+│ │ └── index.js
+│ └── package.json
+└── README.md
+
+## Installation & Setup
+
+### 1.Clone the repository
+
+-git clone Scene-Analysis-suite[https://github.com/ganavlikhita19/Scene-Analysis-suit.git]
+-cd object_count
+
+### 2.Backend Setup
+
+- cd object_count_backend
+- pip install -r requirements.txt
+  -python -m uvicorn main:app --reload
+
+### 3.Frontend Setup
+
+-cd object-count-frontend
+-npm install
+-npm run dev
+
+### 4.How It Works
+
+#### 🔄 Application Flow Diagram
+
+flowchart TD
+A[User Uploads Image / Captures via Webcam] --> B[Frontend (React UI)]
+B --> C[Send Image to Backend API]
+C --> D[FastAPI Backend]
+D --> E[Deep Learning Model]
+E --> F[Detected Objects with Bounding Boxes]
+F --> G[Send JSON Response]
+G --> H[Display Results on UI]
+
+### 5. Sample Ouptut
+
+-Describe the object and its count
+
+---
+
+|Person – 1|
+|Car – 1 |
+|Dog – 2 |
+
+---
+
+### API Response
+
+-Request: Image file
+-Response: JSON containing detected objects and coordinates
+
+```
+
+```
