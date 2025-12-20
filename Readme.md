@@ -60,22 +60,7 @@ Object-Detection-App
 - npm install
 - npm run dev
 
-### 4.How It Works
-
-#### Application Flow Diagram
-
-```mermaid
-flowchart TD
-A[User Uploads Image / Captures via Webcam] --> B[Frontend (React UI)]
-B --> C[Send Image to Backend API]
-C --> D[FastAPI Backend]
-D --> E[Deep Learning Model]
-E --> F[Detected Objects with Bounding Boxes]
-F --> G[Send JSON Response]
-G --> H[Display Results on UI]
-```
-
-### 5. Sample Ouptut
+### 4. Sample Ouptut
 
 - Describe the object and its count
 
@@ -83,14 +68,12 @@ G --> H[Display Results on UI]
 |Car – 1 |
 |Dog – 2 |
 
-### API Response
+### 4.API Response
 
 - Request: Image file
 - Response: JSON containing detected objects and coordinates
 
-### API Endpoint
-
-## 🔌 API Endpoint Flow
+#### Sequence Diagram(How It Works)
 
 ```mermaid
 sequenceDiagram
