@@ -27,10 +27,11 @@ The application allows users to upload images or capture them via a webcam and r
 
 ## Project Structure
 
+```bash
 Object-Detection-App
 ├── backend
-│ ├── app.py
-│ ├── model
+│ ├── main.py
+│ ├── models
 │ │ └── .gitkeep
 │ └── requirements.txt
 ├── frontend
@@ -40,6 +41,7 @@ Object-Detection-App
 │ │ └── index.js
 │ └── package.json
 └── README.md
+```
 
 ## Installation & Setup
 
