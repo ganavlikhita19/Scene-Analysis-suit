@@ -72,9 +72,11 @@ Object_Count/
 
 - Describe the object and its count
 
+```bash
 |Person – 1|
 |Car – 1 |
 |Dog – 2 |
+```
 
 ### 4.API Response
 
