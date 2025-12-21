@@ -28,19 +28,25 @@ The application allows users to upload images or capture them via a webcam and r
 ## Project Structure
 
 ```bash
-Object-Detection-App
-├── backend
-│ ├── main.py
-│ ├── models
-│ │ └── .gitkeep
-│ └── requirements.txt
-├── frontend
-│ ├── public
-│ │ └── index.html
-│ ├── src
-│ │ └── index.js
-│ └── package.json
+Object_Count/
+├── object_count_backend/
+│   ├── models/
+│   │   └── yolov8n.pt
+│   ├── utils/
+│   ├── main.py
+│   └── requirements.txt
+│
+├── object-count-frontend/
+│   ├── public/
+│   ├── src/
+│   ├── index.html
+│   ├── package.json
+│   ├── vite.config.js
+│   └── README.md
+│
+├── .gitignore
 └── README.md
+
 ```
 
 ## Installation & Setup
