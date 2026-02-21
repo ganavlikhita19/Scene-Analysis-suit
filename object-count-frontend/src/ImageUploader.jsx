@@ -2,7 +2,7 @@ import React, { useState, useRef } from "react";
 import Webcam from "react-webcam";
 import "./ImageUploader.css";
 
-const BACKEND_URL = "http://localhost:8000/detect";
+const BACKEND_URL = `${import.meta.env.VITE_API_URL}/detect`;
 
 export default function ImageUploader() {
   const [file, setFile] = useState(null);
